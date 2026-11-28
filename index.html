@@ -101,7 +101,7 @@ footer{background:var(--ink);color:#e8eef4;padding:32px 8%;text-align:center;fon
 <section class="info" id="kontakt">
  <h2>Kontakt oss</h2>
  <p>Spørsmål om tjenestene eller en bestilling?</p>
- <p><a href="mailto:post@bestilltolk.no" style="color:var(--blue)">post@bestilltolk.no</a></p>
+ <p><a href="mailto:bestilltolk@gmail.com" style="color:var(--blue)">bestilltolk@gmail.com</a></p>
 </section>
 <footer>
  [FIRMANAVN] &nbsp;|&nbsp; Org.nr. [ORG.NR.] &nbsp;|&nbsp; [ADRESSE]<br>
@@ -240,7 +240,7 @@ async function send(){
   }
   $("sum").innerHTML='<div class="done"><div style="font-size:44px;color:var(--blue)">✓</div><h2>Bestillingen er sendt</h2><p class="hint">'+(SUBMIT_URL?"Du får bekreftelse på e-post så snart en tolk er funnet.":"Demomodus: ingenting er sendt ennå.")+'</p><button class="primary" onclick="location.reload()">Til forsiden</button></div>';
   $("stack").style.display="none";
- }catch(e){btn.disabled=false;btn.textContent="Send bestilling";$("err2").textContent="Noe gikk galt. Prøv igjen, eller send e-post til post@bestilltolk.no."}
+ }catch(e){btn.disabled=false;btn.textContent="Send bestilling";$("err2").textContent="Noe gikk galt. Prøv igjen, eller send e-post til bestilltolk@gmail.com."}
 }
 </script>
 </body>
