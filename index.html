@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BestillTolk – Profesjonelle tolketjenester</title>
+<meta name="description" content="Bestill kvalifisert tolk enkelt. Tolketjenester for helsevesen, offentlig sektor og næringsliv.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#193047;background:#fff}
+header{height:76px;padding:0 8%;display:flex;align-items:center;
+justify-content:space-between;border-bottom:1px solid #edf0f3}
+.logo{font-size:24px;font-weight:750;color:#174b70}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;color:#536477;font-size:14px}
+button{cursor:pointer;font:inherit;border:0}
+.primary{background:#174b70;color:white;padding:15px 25px;
+border-radius:7px;font-weight:600}
+.primary:hover{background:#103a59}
+.hero{background:#f3f7fa;text-align:center;padding:110px 20px 120px}
+.hero h1{font-size:46px;line-height:1.2;margin:0 auto 18px;max-width:720px}
+.hero p{font-size:18px;color:#68798a;margin-bottom:30px}
+.hero button{font-size:16px}
+section.info{padding:65px 8%;text-align:center}
+.info h2{font-size:28px}
+.cards{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:35px}
+.card{padding:28px;width:260px;border:1px solid #e8edf1;border-radius:10px}
+footer{background:#193047;color:#fff;padding:35px 8%;text-align:center}
+footer a{color:white}
+#booking{display:none;min-height:100vh;background:#fff}
+.bookhead{padding:25px 6%;border-bottom:1px solid #eee}
+.booklogo{font-size:21px;font-weight:bold;color:#174b70}
+.booklayout{display:flex;min-height:calc(100vh - 75px)}
+.answers{width:310px;padding:35px 25px;border-right:1px solid #eee}
+.answers h3{font-size:13px;color:#8794a1;text-transform:uppercase;
+letter-spacing:1px;margin-bottom:25px}
+.answer{padding:12px 10px;border-radius:7px;margin-bottom:8px;
+background:#f6f8fa;font-size:13px;cursor:pointer}
+.answer strong{display:block;color:#788797;font-size:11px;margin-bottom:5px}
+.answer span{color:#193047}
+.mainform{flex:1;display:flex;justify-content:center;align-items:center;
+padding:45px 25px}
+.formcontent{width:100%;max-width:540px}
+.progress{height:4px;background:#edf0f3;border-radius:5px;margin-bottom:45px}
+.progress div{height:100%;background:#174b70;border-radius:5px;width:0}
+.stepno{color:#8492a0;font-size:13px;margin-bottom:16px}
+.question{font-size:29px;font-weight:600;margin-bottom:13px}
+.hint{font-size:14px;color:#8492a0;margin-bottom:28px}
+.field{width:100%;padding:19px;border:1px solid #dce2e8;
+border-radius:8px;font-size:17px;outline:none;background:white}
+.field:focus{border-color:#174b70;box-shadow:0 0 0 3px #174b7012}
+.actions{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.next{background:#174b70;color:white;padding:14px 25px;border-radius:7px}
+.back{background:white;color:#617183;padding:12px}
+.required{color:#c64d4d}
+.auth{max-width:480px;margin:auto;padding:45px 20px;text-align:center}
+.auth h1{font-size:30px;margin-bottom:12px}
+.auth p{color:#788797;margin-bottom:30px}
+.auth button{width:100%;padding:17px;margin:7px 0;border-radius:8px;
+border:1px solid #e0e5ea;background:white;color:#193047}
+.auth button.guest{background:#174b70;color:white;border-color:#174b70}
+.smallnote{font-size:12px;color:#99a2aa;margin-top:30px}
+.success{text-align:center}
+.success h2{font-size:28px}
+@media(max-width:700px){
+ header{padding:0 5%}nav{gap:12px}nav a{font-size:12px}
+ .hero{padding:80px 20px}.hero h1{font-size:34px}
+ .booklayout{display:block}.answers{width:100%;border:0;padding:15px 20px;
+ display:flex;gap:8px;overflow-x:auto}.answers h3{display:none}
+ .answer{min-width:150px}.mainform{padding:35px 22px;align-items:flex-start}
+ .question{font-size:25px}
+}
+</style>
+</head>
+<body>
+
+<div id="home">
+<header>
+ <div class="logo">BestillTolk</div>
+ <nav>
+  <a href="#tjenester">Tjenester</a>
+  <a href="#om">Om oss</a>
+  <a href="#kontakt">Kontakt</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <h1>Vi tilbyr kun kvalifiserte tolker.</h1>
+ <p>Bestill tolk enkelt. Trygt, effektivt og profesjonelt.</p>
+ <button class="primary" onclick="startBooking()">Bestill tolk →</button>
+</div>
+
+<section class="info" id="tjenester">
+ <h2>Våre tolketjenester</h2>
+ <div class="cards">
+  <div class="card"><h3>Telefontolking</h3>
+   <p>Enkel og fleksibel tolking på telefon.</p></div>
+  <div class="card"><h3>Videotolking</h3>
+   <p>Profesjonell tolking via video.</p></div>
+  <div class="card"><h3>Oppmøtetolking</h3>
+   <p>Tolk fysisk til stede når du trenger det.</p></div>
+ </div>
+</section>
+
+<section class="info" id="om">
+ <h2>Om BestillTolk</h2>
+ <p>Vi formidler tolketjenester til offentlige og private virksomheter.</p>
+</section>
+
+<section class="info" id="kontakt">
+ <h2>Kontakt oss</h2>
+ <p>Ta kontakt dersom du har spørsmål om våre tjenester.</p>
+ <p>post@bestilltolk.no</p>
+</section>
+
+<footer>BestillTolk · Profesjonelle tolketjenester</footer>
+</div>
+
+<div id="booking">
+ <div class="bookhead">
+  <div class="booklogo">BestillTolk</div>
+ </div>
+
+ <div id="auth" class="auth">
+  <h1>Velkommen til bestilling</h1>
+  <p>Velg hvordan du ønsker å fortsette.</p>
+  <button onclick="authMessage('Innlogging')">Logg inn</button>
+  <button onclick="authMessage('Opprett konto')">Opprett en konto</button>
+  <button class="guest" onclick="beginGuest()">Fortsett som gjest →</button>
+  <div class="smallnote">Du kan bestille tolk uten å opprette en konto.</div>
+ </div>
+
+ <div id="wizard" class="booklayout" style="display:none">
+  <aside class="answers">
+   <h3>Dine opplysninger</h3>
+   <div id="answerlist"></div>
+  </aside>
+  <main class="mainform">
+   <div class="formcontent" id="formcontent">
+    <div class="progress"><div id="progressbar"></div></div>
+    <div class="stepno" id="stepno"></div>
+    <div class="question" id="question"></div>
+    <div class="hint" id="hint"></div>
+    <div id="fieldarea"></div>
+    <div class="actions">
+     <button class="back" onclick="previous()">← Tilbake</button>
+     <button class="next" onclick="next()">Fortsett →</button>
+    </div>
+   </div>
+  </main>
+ </div>
+</div>
+
+<script>
+const questions = [
+ {key:"contact",title:"Kontaktperson",hint:"Skriv inn navnet på personen som bestiller.",placeholder:"Ditt navn",required:true,type:"text"},
+ {key:"company",title:"Kunde",hint:"Hvilken virksomhet eller organisasjon bestiller?",placeholder:"Firmanavn",required:true,type:"text"},
+ {key:"email",title:"E-post",hint:"Vi sender bekreftelse til denne adressen.",placeholder:"din@epost.no",required:true,type:"email"},
+ {key:"phone",title:"Telefonnummer",hint:"Skriv inn et telefonnummer vi kan nå deg på.",placeholder:"Telefonnummer",required:true,type:"tel"},
+ {key:"language",title:"Hvilket språk trenger du tolk i?",hint:"Velg språket du ønsker hjelp med.",required:true,type:"select",options:["Arabisk","Engelsk","Somali","Tigrinja","Polsk","Ukrainsk","Tyrkisk","Persisk","Annet"]},
+ {key:"method",title:"Hvordan ønsker du tolking?",hint:"Velg ønsket tolkemetode.",required:true,type:"select",options:["Telefontolking","Videotolking","Oppmøtetolking"]},
+ {key:"date",title:"Når trenger du tolk?",hint:"Velg dato for oppdraget.",required:true,type:"date"},
+ {key:"time",title:"Hvilket klokkeslett?",hint:"Oppgi ønsket starttidspunkt.",required:true,type:"time"},
+ {key:"details",title:"Tilleggsinformasjon",hint:"Har du noen kommentarer? Dette feltet er valgfritt.",placeholder:"Skriv her ...",required:false,type:"textarea"}
+];
+
+let index=0;
+let values={};
+
+function startBooking(){
+ document.getElementById("home").style.display="none";
+ document.getElementById("booking").style.display="block";
+ document.getElementById("auth").style.display="block";
+ window.scrollTo(0,0);
+}
+function authMessage(type){
+ alert(type+" blir aktivert når innloggingssystemet er koblet til. Du kan fortsette som gjest i mellomtiden.");
+}
+function beginGuest(){
+ document.getElementById("auth").style.display="none";
+ document.getElementById("wizard").style.display="flex";
+ index=0;render();
+}
+function render(){
+ const q=questions[index];
+ document.getElementById("stepno").textContent="SPØRSMÅL "+(index+1)+" AV "+questions.length;
+ document.getElementById("question").innerHTML=q.title+(q.required?' <span class="required">*</span>':'');
+ document.getElementById("hint").textContent=q.hint;
+ document.getElementById("progressbar").style.width=(index/questions.length*100)+"%";
+ let area=document.getElementById("fieldarea");
+ let value=values[q.key]||"";
+ if(q.type==="select"){
+  area.innerHTML='<select class="field" id="current" aria-label="'+q.title+'"><option value="">Velg et alternativ</option>'+q.options.map(o=>'<option>'+o+'</option>').join("")+'</select>';
+ }else if(q.type==="textarea"){
+  area.innerHTML='<textarea class="field" id="current" rows="3" placeholder="'+q.placeholder+'"></textarea>';
+ }else{
+  area.innerHTML='<input class="field" id="current" type="'+q.type+'" placeholder="'+(q.placeholder||"")+'" aria-label="'+q.title+'">';
+ }
+ document.getElementById("current").value=value;
+ document.getElementById("current").addEventListener("keydown",e=>{
+  if(e.key==="Enter" && q.type!=="textarea"){
+   e.preventDefault();next();
+  }
+ });
+ document.getElementById("current").focus();
+ document.querySelector(".back").style.visibility=index===0?"hidden":"visible";
+ updateAnswers();
+}
+function updateAnswers(){
+ const list=document.getElementById("answerlist");
+ list.innerHTML="";
+ questions.forEach((q,i)=>{
+  if(values[q.key]){
+   let div=document.createElement("div");
+   div.className="answer";
+   div.innerHTML="<strong>"+q.title+" · REDIGER</strong><span></span>";
+   div.querySelector("span").textContent=values[q.key];
+   div.onclick=()=>{index=i;render()};
+   list.appendChild(div);
+  }
+ });
+}
+function next(){
+ const q=questions[index];
+ const input=document.getElementById("current");
+ const val=input.value.trim();
+ if(q.required && !val){
+  input.focus();input.style.borderColor="#c64d4d";return;
+ }
+ if(q.type==="email" && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+  input.style.borderColor="#c64d4d";input.focus();return;
+ }
+ values[q.key]=val;
+ if(index<questions.length-1){
+  index++;render();
+ }else{
+  showSummary();
+ }
+}
+function previous(){
+ if(index>0){index--;render()}
+}
+function showSummary(){
+ document.getElementById("formcontent").innerHTML=`
+ <div class="success">
+ <div style="font-size:42px">✓</div>
+ <h2>Kontroller bestillingen</h2>
+ <p style="color:#8492a0">Se over opplysningene før du sender.</p>
+ <div id="finalanswers" style="text-align:left;margin:25px 0"></div>
+ <button class="next" onclick="submitDemo()">Send bestillingsforespørsel →</button>
+ <p><button class="back" onclick="render()">← Rediger svar</button></p>
+ </div>`;
+ const box=document.getElementById("finalanswers");
+ questions.forEach(q=>{
+  if(values[q.key]){
+   let row=document.createElement("div");
+   row.style.cssText="padding:12px;border-bottom:1px solid #eee;font-size:14px";
+   row.innerHTML="<strong>"+q.title+": </strong>";
+   row.appendChild(document.createTextNode(values[q.key]));
+   box.appendChild(row);
+  }
+ });
+}
+function submitDemo(){
+ alert("Dette er en demonstrasjon. Bestillingen lagres eller sendes ikke ennå. Et sikkert bestillingssystem må kobles til før nettsiden tas i bruk.");
+}
+</script>
+</body>
+</html>
